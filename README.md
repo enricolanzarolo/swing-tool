@@ -1,4 +1,4 @@
-# 📈 SwingTool — Trading Analyzer by Enrico 2026
+# SwingTool — Trading Analyzer by Enrico 2026
 
 Tool di analisi swing trading con AI, indicatori tecnici e backtesting.
 Questo progetto è ancora in fase di testing, realizzato principalmente con AI
@@ -25,10 +25,10 @@ python modules/data_fetcher.py
 
 ```
 swing_tool/
-├── config.py               ← ⚙️  Tutti i parametri (modifica qui)
-├── requirements.txt        ← 📦 Dipendenze Python
-├── .env.example            ← 🔑 Template chiavi API
-├── main.py                 ← 🌐 App Flask (Modulo 8)
+├── config.py               ←   Tutti i parametri (modifica qui)
+├── requirements.txt        ←  Dipendenze Python
+├── .env.example            ←  Template chiavi API
+├── main.py                 ←  App Flask (Modulo 8)
 │
 ├── modules/
 │   ├── data_fetcher.py     ← MOD 1: Dati Yahoo Finance
